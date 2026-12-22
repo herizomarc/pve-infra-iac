@@ -109,7 +109,6 @@ resource "proxmox_virtual_environment_vm" "factory_server" {
   lifecycle {
     ignore_changes = [
       clone,
-      disk,
       initialization,
       network_device,
       operating_system,

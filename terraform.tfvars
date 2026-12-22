@@ -33,7 +33,10 @@ virtual_machines = {
     cpu_cores   = 4
     memory_mb   = 8192
     description = "Kubernetes Worker Node 01 (AWX & Core Workloads)"
-    storage_disks = [{ interface = "scsi0", size_gb = 50 }]
+    storage_disks = [
+      { interface = "scsi0", size_gb = 50 },
+      { interface = "scsi1", size_gb = 30 }
+    ]
     networks = [
       { bridge = "vmbr0", ip_address = "10.10.99.41/24" },
       { bridge = "vmbr1", vlan_id = 10, ip_address = "10.10.10.11/24", gateway = "10.10.10.1" }
@@ -45,7 +48,10 @@ virtual_machines = {
     cpu_cores   = 4
     memory_mb   = 8192
     description = "Kubernetes Worker Node 02 (GitOps & Applications)"
-    storage_disks = [{ interface = "scsi0", size_gb = 50 }]
+    storage_disks = [
+      { interface = "scsi0", size_gb = 50 },
+      { interface = "scsi1", size_gb = 30 }
+    ]
     networks = [
       { bridge = "vmbr0", ip_address = "10.10.99.42/24" },
       { bridge = "vmbr1", vlan_id = 10, ip_address = "10.10.10.12/24", gateway = "10.10.10.1" }
